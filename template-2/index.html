@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hotel Ramdev — Rooms in Pokhran, 1.4 km from Ramdevra station</title>
+<meta name="description" content="Hotel Ramdev at Jaipal Basti, Pokhran, Rajasthan — 1.4 km from Ramdevra railway station. Six room types from ₹1,800, in-house restaurant, garden and lawn, banquet hall, on-site parking. Book direct." />
+
+<meta property="og:title" content="Hotel Ramdev — Rooms in Pokhran, near Ramdevra" />
+<meta property="og:description" content="Six room types from ₹1,800 a night at Jaipal Basti, Pokhran. In-house restaurant, garden, banquet hall and parking at the door." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="images/property-cover-1.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══════════════════ TOPBAR ═══════════════════ -->
+<div class="topbar">
+  <div class="container">
+    <div class="left">
+      <span><span class="dot"></span> Free Wi-Fi</span>
+      <span><span class="dot"></span> In-house restaurant</span>
+      <span><span class="dot"></span> 1.4 km from Ramdevra station</span>
+    </div>
+    <div class="right">Need a room tonight? <a href="contact.html">Talk to us →</a></div>
+  </div>
+</div>
+
+<!-- ═══════════════════ NAV ═══════════════════ -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">Hotel Ramdev</a>
+    <ul class="nav-links">
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="facilities.html">Facilities</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="#" class="btn btn-primary btn-sm" data-book>Check Rates</a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-left">
+      <div class="hero-eyebrow"><span class="dot"></span> Jaipal Basti · Pokhran · 1.4 km from Ramdevra</div>
+      <h1>A room on the road to Ramdevra.</h1>
+      <p>A sandstone hotel with six kinds of room, an in-house kitchen with an Indian chef, a garden that comes into its own after five, and parking right at the door.</p>
+      <div class="hero-cta-row">
+        <a href="#" class="btn btn-primary btn-lg" data-book>Check Availability</a>
+        <a href="rooms.html" class="btn btn-ghost btn-lg">Browse Rooms</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="num">6</span><span class="lbl">Room types</span></div>
+        <div class="hero-stat"><span class="num">1.4 km</span><span class="lbl">To Ramdevra station</span></div>
+        <div class="hero-stat"><span class="num">42</span><span class="lbl">Amenities</span></div>
+        <div class="hero-stat"><span class="num">₹1,800</span><span class="lbl">From / night</span></div>
+      </div>
+    </div>
+
+    <div class="booking-card">
+      <h3>Find a room</h3>
+      <p class="subtle">Live rates and availability on our own booking page.</p>
+      <form id="booking-form">
+        <div class="row">
+          <div class="field">
+            <label for="hi-checkin">Check-in</label>
+            <input id="hi-checkin" name="checkin" type="date" />
+          </div>
+          <div class="field">
+            <label for="hi-checkout">Check-out</label>
+            <input id="hi-checkout" name="checkout" type="date" />
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="hi-adults">Adults</label>
+            <select id="hi-adults">
+              <option value="1">1 adult</option>
+              <option value="2" selected>2 adults</option>
+              <option value="3">3 adults</option>
+              <option value="4">4 adults</option>
+              <option value="5">5 adults</option>
+              <option value="6">6 adults</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="hi-children">Children</label>
+            <select id="hi-children">
+              <option value="0" selected>No children</option>
+              <option value="1">1 child</option>
+              <option value="2">2 children</option>
+              <option value="3">3 children</option>
+              <option value="4">4 children</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="hi-room">Room type (optional)</label>
+          <select id="hi-room">
+            <option selected>No preference</option>
+            <option>Deluxe Room</option>
+            <option>Superior Room</option>
+            <option>Twin Room</option>
+            <option>Family Room</option>
+            <option>Suite Room</option>
+            <option>Banquet Hall / function</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Check Rates</button>
+      </form>
+      <div class="price-hint">
+        <span>From</span>
+        <strong>₹1,800 / night</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ HIGHLIGHTS STRIP ═══════════════════ -->
+<section class="highlights" style="padding: 28px 0;">
+  <div class="container highlights-grid">
+    <div class="highlight">
+      <div class="highlight-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0114 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"/></svg>
+      </div>
+      <div class="highlight-text"><strong>Free Wi-Fi</strong><span>Across the property, included in the room.</span></div>
+    </div>
+    <div class="highlight">
+      <div class="highlight-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+      </div>
+      <div class="highlight-text"><strong>In-house kitchen</strong><span>Indian chef, room service, kids' menu.</span></div>
+    </div>
+    <div class="highlight">
+      <div class="highlight-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 12h18M8 6V4M16 6V4"/></svg>
+      </div>
+      <div class="highlight-text"><strong>1.4 km to Ramdevra</strong><span>Pokaran station 8.5 km. Taxi at the desk.</span></div>
+    </div>
+    <div class="highlight">
+      <div class="highlight-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <div class="highlight-text"><strong>24-hour reception</strong><span>Security on the gate round the clock.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
+<section class="about">
+  <div class="container about-grid">
+    <div class="about-image">
+      <img src="images/property-reception-lobby.jpg" alt="The lobby at Hotel Ramdev — teal sofas, a patterned tile floor, and an arched screen" />
+    </div>
+    <div class="about-text">
+      <div class="section-eyebrow">About</div>
+      <h2 class="section-title">Built for the road, not for the brochure.</h2>
+      <p>Most people arrive at Hotel Ramdev on their way somewhere — to the Ramdevra darshan, out towards Jaisalmer, or off the overnight train with a long day still ahead. The hotel is built for exactly that: easy to find, easy to park at, and quiet once the door shuts.</p>
+      <p>The building is local sandstone, cut and carved the way Rajasthan has always cut it. Inside it's air-conditioned, freshly finished, and looked after daily. Reception stays staffed, the kitchen cooks to order, and the garden is there when the afternoon finally lets up.</p>
+      <ul class="about-features">
+        <li>6 room types, ₹1,800 to ₹4,000</li>
+        <li>In-house restaurant &amp; room service</li>
+        <li>Private garden, lawn and terrace</li>
+        <li>Banquet hall for functions</li>
+        <li>Travel desk, taxi and car rental</li>
+        <li>On-site parking, including accessible bays</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ ROOMS ═══════════════════ -->
+<section class="rooms">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Rooms</div>
+        <h2 class="section-title">Six ways to stay, one rate card.</h2>
+      </div>
+      <p class="section-lede">Every room is air-conditioned, with an attached bathroom, hot and cold water, and a smart TV. The differences are in the beds, the balcony, and how many people fit. Rates are per night, before taxes.</p>
+    </div>
+
+    <div class="rooms-grid">
+      <article class="room-card">
+        <div class="room-img">
+          <img src="images/deluxe-cover-1.jpg" alt="Deluxe Room at Hotel Ramdev — double bed, armchair, and a window onto the garden" />
+          <span class="room-badge">Most Booked</span>
+        </div>
+        <div class="room-body">
+          <h3>Deluxe Room</h3>
+          <div class="meta"><span>1 double bed</span><span>100 sq ft</span><span>Sleeps 2, max 3</span></div>
+          <div class="price">
+            <span class="from">From</span>
+            <span class="now">₹1,800</span>
+            <span class="per">/ night + taxes</span>
+          </div>
+          <ul class="room-features">
+            <li>Garden view</li><li>Smart TV</li><li>Mini-fridge</li><li>Electric kettle</li>
+          </ul>
+          <div class="room-cta">
+            <a href="rooms.html#deluxe-room" class="btn btn-outline btn-sm">Details</a>
+            <a href="#" class="btn btn-primary btn-sm" data-book>Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-img">
+          <img src="images/twin-cover-1.jpg" alt="Twin Room at Hotel Ramdev — a double bed and a single bed" />
+        </div>
+        <div class="room-body">
+          <h3>Twin Room</h3>
+          <div class="meta"><span>1 double + 1 single</span><span>100 sq ft</span><span>Sleeps 3, max 4</span></div>
+          <div class="price">
+            <span class="from">From</span>
+            <span class="now">₹2,200</span>
+            <span class="per">/ night + taxes</span>
+          </div>
+          <ul class="room-features">
+            <li>Private balcony</li><li>USB charging</li><li>Work desk</li><li>Smart TV</li>
+          </ul>
+          <div class="room-cta">
+            <a href="rooms.html#twin-room" class="btn btn-outline btn-sm">Details</a>
+            <a href="#" class="btn btn-primary btn-sm" data-book>Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-img">
+          <img src="images/family-cover-1.jpg" alt="Family Room at Hotel Ramdev — two double beds with a private balcony" />
+          <span class="room-badge">Sleeps 6</span>
+        </div>
+        <div class="room-body">
+          <h3>Family Room</h3>
+          <div class="meta"><span>2 double beds</span><span>100 sq ft</span><span>Sleeps 4, max 6</span></div>
+          <div class="price">
+            <span class="from">From</span>
+            <span class="now">₹2,500</span>
+            <span class="per">/ night + taxes</span>
+          </div>
+          <ul class="room-features">
+            <li>Private balcony</li><li>Extra mattress</li><li>Work desk</li><li>Mini-fridge</li>
+          </ul>
+          <div class="room-cta">
+            <a href="rooms.html#family-room" class="btn btn-outline btn-sm">Details</a>
+            <a href="#" class="btn btn-primary btn-sm" data-book>Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-img">
+          <img src="images/suite-cover-1.jpg" alt="Suite Room at Hotel Ramdev — bedroom opening through an arch to a private dining area" />
+          <span class="room-badge">Private dining</span>
+        </div>
+        <div class="room-body">
+          <h3>Suite Room</h3>
+          <div class="meta"><span>1 double bed</span><span>Dining area</span><span>Sleeps 3</span></div>
+          <div class="price">
+            <span class="from">From</span>
+            <span class="now">₹4,000</span>
+            <span class="per">/ night + taxes</span>
+          </div>
+          <ul class="room-features">
+            <li>Own dining table</li><li>No extra-guest fee</li><li>In-room safe</li><li>44 amenities</li>
+          </ul>
+          <div class="room-cta">
+            <a href="rooms.html#suite-room" class="btn btn-outline btn-sm">Details</a>
+            <a href="#" class="btn btn-primary btn-sm" data-book>Book</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center; margin-top: 36px;">
+      <a href="rooms.html" class="btn btn-dark">Compare All Six Rooms →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ AMENITIES ═══════════════════ -->
+<section class="amenities">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Amenities</div>
+        <h2 class="section-title">Forty-two things, counted honestly.</h2>
+      </div>
+      <p class="section-lede">No spa, no pool, no rooftop bar — this is a working hotel on a working road. What's here is here because guests on this route actually need it.</p>
+    </div>
+
+    <div class="amenities-grid">
+      <div class="amenity">
+        <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0114 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"/></svg></div>
+        <h4>Wi-Fi</h4>
+        <p>Free across the property. Photocopying and printing at the desk if the paperwork follows you here.</p>
+      </div>
+      <div class="amenity">
+        <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/></svg></div>
+        <h4>Restaurant &amp; room service</h4>
+        <p>In-house kitchen with an Indian chef, a dining area, and food to your door. Breakfast available; kids' menu too.</p>
+      </div>
+      <div class="amenity">
+        <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V12M12 12c0-4 3-7 7-7 0 4-3 7-7 7zM12 12c0-4-3-7-7-7 0 4 3 7 7 7z"/></svg></div>
+        <h4>Garden, lawn &amp; terrace</h4>
+        <p>A private garden and lawn beside the building, a terrace above, and outdoor furniture on both.</p>
+      </div>
+      <div class="amenity">
+        <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+        <h4>Banquet hall</h4>
+        <p>A hall that seats a function and sleeps ten. Events and parties are allowed — ask reception for dates.</p>
+      </div>
+      <div class="amenity">
+        <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17H3v-6l2-4h11l3 4h2v6h-2M5 17h12"/></svg></div>
+        <h4>Travel desk</h4>
+        <p>Private taxi, car rental, a shared shuttle, and tour assistance. Tell us your train and a car will meet it.</p>
+      </div>
+      <div class="amenity">
+        <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 17V7h4a3 3 0 010 6H9"/></svg></div>
+        <h4>On-site parking</h4>
+        <p>Parking in the forecourt, free for guests, with accessible spaces near the entrance.</p>
+      </div>
+      <div class="amenity">
+        <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
+        <h4>24-hour security</h4>
+        <p>A guard on the gate round the clock, a staffed reception, a first-aid kit, and a wake-up call if the train is early.</p>
+      </div>
+      <div class="amenity">
+        <div class="amenity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h4>In the room</h4>
+        <p>Air conditioning, geyser, smart TV with OTT apps, mini-fridge, electric kettle, safe and a workspace — in all six types.</p>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top: 36px;">
+      <a href="facilities.html" class="btn btn-dark">See All Facilities →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ DINING ═══════════════════ -->
+<section class="dining">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Eat &amp; Drink</div>
+        <h2 class="section-title">One kitchen, and somewhere to sit outside.</h2>
+      </div>
+      <p class="section-lede">An in-house restaurant with an Indian chef, and a garden that becomes the best part of the property from about five o'clock.</p>
+    </div>
+
+    <div class="dining-grid">
+      <article class="dining-card">
+        <div class="dining-card-image">
+          <img src="images/suite-others.jpg" alt="A table laid for four at Hotel Ramdev" />
+        </div>
+        <div class="dining-card-body">
+          <span class="type">Multi-cuisine · In-house</span>
+          <h3>The Restaurant</h3>
+          <p>An in-house kitchen with an Indian chef, and a dining area to eat it in. Room service runs to the door if you'd rather not come down, and there's a kids' menu for the ones who won't eat what you ordered.</p>
+          <div class="hours">
+            <span class="lbl">Breakfast</span><span class="val">Available — tell reception the night before</span>
+          </div>
+          <div class="hours">
+            <span class="lbl">Room service</span><span class="val">To your door</span>
+          </div>
+          <div class="hours">
+            <span class="lbl">Kids' menu</span><span class="val">On request</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="dining-card">
+        <div class="dining-card-image">
+          <img src="images/property-cover-1.jpg" alt="Hotel Ramdev from above — the lawn and garden sit beside the main building" />
+        </div>
+        <div class="dining-card-body">
+          <span class="type">Outdoor · Garden &amp; lawn</span>
+          <h3>The Garden</h3>
+          <p>A private garden and lawn on the side of the building, a terrace above, and outdoor furniture on both. In the Thar these are afternoon-proof rather than afternoon-friendly — but once the sun drops they earn their keep.</p>
+          <div class="hours">
+            <span class="lbl">Outdoor seating</span><span class="val">Garden, lawn and terrace</span>
+          </div>
+          <div class="hours">
+            <span class="lbl">For children</span><span class="val">Play area on the property</span>
+          </div>
+          <div class="hours">
+            <span class="lbl">Indoors</span><span class="val">Common seating when it's too hot</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ LOCATION ═══════════════════ -->
+<section class="location">
+  <div class="container">
+    <div class="location-grid">
+      <div class="location-text">
+        <div class="section-eyebrow">Location</div>
+        <h2 class="section-title">At Jaipal Basti, on the Pokhran road.</h2>
+        <p>The hotel sits right on the road in Pokhran tehsil, so arrivals at odd hours are simple — which, given the trains, is most of them. Ramdevra station is the closest railhead; Pokaran town is a little further out.</p>
+        <ul class="location-distances">
+          <li>
+            <div class="dist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 21h18M5 21V8l7-5 7 5v13"/></svg></div>
+            <div class="place"><strong>Patel Bhawan</strong><span>The nearest landmark on the road</span></div>
+            <div class="km">1.1 km</div>
+          </li>
+          <li>
+            <div class="dist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 12h18M8 6V4M16 6V4"/></svg></div>
+            <div class="place"><strong>Ramdevra Railway Station</strong><span>A few minutes by auto or taxi</span></div>
+            <div class="km">1.4 km</div>
+          </li>
+          <li>
+            <div class="dist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 12h18M8 6V4M16 6V4"/></svg></div>
+            <div class="place"><strong>Pokaran Railway Station</strong><span>Travel desk will send a car</span></div>
+            <div class="km">8.5 km</div>
+          </li>
+          <li>
+            <div class="dist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 12h2l3-9 4 18 3-12 2 3h4"/></svg></div>
+            <div class="place"><strong>Shree Ashapurna Restaurant</strong><span>In Pokhran town</span></div>
+            <div class="km">9.0 km</div>
+          </li>
+          <li>
+            <div class="dist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 12h2l3-9 4 18 3-12 2 3h4"/></svg></div>
+            <div class="place"><strong>Makrana-Raj Restaurant</strong><span>In Pokhran town</span></div>
+            <div class="km">9.0 km</div>
+          </li>
+        </ul>
+        <a href="https://www.google.com/maps/search/?api=1&query=27.0069035%2C71.9166296" target="_blank" rel="noopener" class="btn btn-outline">Get Directions</a>
+      </div>
+      <div class="location-image">
+        <img src="images/property-cover-2.jpg" alt="Hotel Ramdev seen from the road, with the gate and forecourt parking" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ BOOK DIRECT ═══════════════════ -->
+<section class="offers">
+  <div class="container">
+    <div class="section-header" style="grid-template-columns: 1fr;">
+      <div>
+        <div class="section-eyebrow">Book Direct</div>
+        <h2 class="section-title">Straight from the hotel, with nobody in between.</h2>
+        <p class="section-lede">Our booking page is the hotel's own. It holds the room the moment you pay, and it shows the whole price before you do.</p>
+      </div>
+    </div>
+
+    <div class="offers-grid">
+      <div class="offer">
+        <span class="offer-tag">The direct rate</span>
+        <h4>No agent in the middle</h4>
+        <p>Book on our own page and there's no travel agent taking a cut of the room. The rate you see is the hotel's rate.</p>
+      </div>
+      <div class="offer">
+        <span class="offer-tag">Taxes up front</span>
+        <h4>The price is the price</h4>
+        <p>Taxes and fees are itemised at checkout before you pay, not added on after. Nothing is left to the desk.</p>
+      </div>
+      <div class="offer">
+        <span class="offer-tag">Instant</span>
+        <h4>Confirmed on the spot</h4>
+        <p>Live availability for your nights, and a confirmation the moment the payment lands. No waiting on a callback.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ HOUSE RULES ═══════════════════ -->
+<section class="offers" style="padding-top: 0;">
+  <div class="container">
+    <div class="section-header" style="grid-template-columns: 1fr;">
+      <div>
+        <div class="section-eyebrow">House Rules</div>
+        <h2 class="section-title">Nothing that should surprise you at the desk.</h2>
+        <p class="section-lede">The full policy is shown again on the booking page before you pay. The short version is below.</p>
+      </div>
+    </div>
+
+    <div class="offers-grid">
+      <div class="offer">
+        <span class="offer-tag">Timings</span>
+        <h4>Check-in 12:00 PM, check-out 11:00 AM</h4>
+        <p>Early check-in and late check-out can be arranged on request, subject to the room being free. Reception is staffed 24 hours.</p>
+      </div>
+      <div class="offer">
+        <span class="offer-tag">On the property</span>
+        <h4>Smoke-free indoors, no pets</h4>
+        <p>Designated smoking areas are outside; the indoor violation fee is ₹2,000. Guests are responsible for damage to hotel property.</p>
+      </div>
+      <div class="offer">
+        <span class="offer-tag">Cancellation</span>
+        <h4>Terms vary by rate and dates</h4>
+        <p>The cancellation terms that apply to your booking are shown on the booking page before payment. No-shows are charged for the first night.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CTA BANNER ═══════════════════ -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Off the train, and up the road.</h2>
+    <p>Ramdevra fills up around the fair and the festival days, and the rooms here go with it. If you know your dates, take them now.</p>
+    <a href="#" class="btn btn-primary btn-lg" data-book>Check Rates &amp; Book</a>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Hotel Ramdev</a>
+        <p>A sandstone hotel at Jaipal Basti, Pokhran — six room types, an in-house restaurant, and a garden, 1.4 km from Ramdevra station.</p>
+      </div>
+      <div class="footer-col">
+        <h4>The Hotel</h4>
+        <ul>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Find Us</h4>
+        <ul>
+          <li>Hotel Ramdev, Jaipal Basti</li>
+          <li>Pokhran, Rajasthan — 345023</li>
+          <li><a href="mailto:hotelramdev4000@gmail.com">hotelramdev4000@gmail.com</a></li>
+          <li><a href="https://digibooking.in/H585" target="_blank" rel="noopener">digibooking.in/H585</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Good to Know</h4>
+        <ul>
+          <li>Check-in 12:00 PM</li>
+          <li>Check-out 11:00 AM</li>
+          <li>Couple friendly</li>
+          <li>Smoke-free property</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© <span data-year>2026</span> Hotel Ramdev. All rights reserved.</div>
+      <div class="powered">Powered by DigiStay</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
