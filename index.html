@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hotel Ramdev — Pick a website design</title>
+<meta name="description" content="Three complete website designs for Hotel Ramdev, Pokhran — the same rooms, rates, photos and booking page, presented three different ways. Pick the one that fits." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #0F1419;
+    --ink: #FFFFFF;
+    --ink-soft: rgba(255,255,255,0.72);
+    --muted: rgba(255,255,255,0.5);
+    --accent: #FF6A3D;
+    --line: rgba(255,255,255,0.1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 28px; }
+
+  /* Nav */
+  .nav {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+  .brand {
+    display: flex; align-items: center; gap: 10px;
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  .brand .mark {
+    width: 32px; height: 32px;
+    background: var(--accent);
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    color: #fff;
+  }
+  .nav-meta { font-size: 13px; color: var(--ink-soft); }
+  .nav-meta strong { color: var(--ink); font-weight: 600; }
+
+  /* Hero */
+  .hero { padding: 80px 0 50px; }
+  .hero-eyebrow {
+    display: inline-block;
+    background: rgba(255,106,61,0.15);
+    color: var(--accent);
+    padding: 6px 14px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 18px;
+    max-width: 760px;
+  }
+  .hero h1 em { font-style: italic; font-weight: 500; color: var(--accent); }
+  .hero p {
+    font-size: 18px;
+    color: var(--ink-soft);
+    max-width: 620px;
+    line-height: 1.65;
+  }
+
+  /* Templates grid */
+  .templates { padding: 40px 0 100px; }
+  .templates-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .template-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+  }
+  .template-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255,255,255,0.22);
+    background: rgba(255,255,255,0.05);
+  }
+  .template-img {
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  .template-img img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+  .template-card:hover .template-img img { transform: scale(1.04); }
+  .template-pill {
+    position: absolute;
+    top: 14px; left: 14px;
+    background: rgba(15, 20, 25, 0.78);
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 100px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    backdrop-filter: blur(6px);
+  }
+  .template-pill .dot {
+    display: inline-block;
+    width: 6px; height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .template-body {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .template-body h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    letter-spacing: -0.01em;
+  }
+  .template-body .sub {
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .template-body p {
+    color: var(--ink-soft);
+    font-size: 14.5px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+  }
+  .template-meta {
+    list-style: none;
+    margin-bottom: 24px;
+    flex: 1;
+  }
+  .template-meta li {
+    display: flex;
+    justify-content: space-between;
+    padding: 9px 0;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+  }
+  .template-meta li:last-child { border-bottom: 1px solid var(--line); }
+  .template-meta .lbl { color: var(--muted); }
+  .template-meta .val { color: var(--ink); font-weight: 500; }
+  .template-cta-row {
+    display: flex;
+    gap: 8px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 11px 18px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    transition: all 0.2s;
+    flex: 1;
+    cursor: pointer;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .btn-primary:hover { background: #E25A2E; border-color: #E25A2E; }
+  .btn-outline {
+    background: transparent;
+    color: var(--ink);
+    border-color: rgba(255,255,255,0.22);
+  }
+  .btn-outline:hover {
+    background: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.4);
+  }
+
+  /* How it works */
+  .how {
+    padding: 80px 0;
+    border-top: 1px solid var(--line);
+  }
+  .how-header {
+    text-align: center;
+    margin-bottom: 50px;
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .how-header h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(28px, 3.4vw, 40px);
+    font-weight: 400;
+    margin-bottom: 14px;
+    letter-spacing: -0.015em;
+  }
+  .how-header h2 em { font-style: italic; color: var(--accent); }
+  .how-header p {
+    color: var(--ink-soft);
+    font-size: 16px;
+  }
+  .how-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  .how-step {
+    padding: 26px 0 0;
+    border-top: 1px solid var(--line);
+    position: relative;
+  }
+  .how-step .n {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    color: var(--accent);
+    display: inline-block;
+    margin-bottom: 14px;
+    font-weight: 500;
+  }
+  .how-step h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .how-step p {
+    color: var(--ink-soft);
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* Footer */
+  footer {
+    padding: 36px 0;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  footer a { color: var(--accent); }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .templates-grid { grid-template-columns: 1fr; }
+    .how-grid { grid-template-columns: 1fr 1fr; }
+    .nav-meta { display: none; }
+  }
+  @media (max-width: 580px) {
+    .how-grid { grid-template-columns: 1fr; }
+    .hero { padding: 50px 0 30px; }
+    .hero h1 { font-size: 38px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <span class="mark">HR</span>
+      Hotel Ramdev
+    </a>
+    <div class="nav-meta">Three designs · <strong>same hotel, same rates</strong></div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <span class="hero-eyebrow">Website Designs</span>
+    <h1>One hotel. <em>Three ways to show it.</em></h1>
+    <p>Three complete websites for Hotel Ramdev, Jaipal Basti, Pokhran — the same six rooms, the same rates, the same 34 photographs of the property, and the same booking page. What changes is the design. Open each one and pick the one that looks like the hotel you run.</p>
+  </div>
+</section>
+
+<section class="templates">
+  <div class="container">
+    <div class="templates-grid">
+
+      <article class="template-card">
+        <div class="template-img">
+          <img src="template-1/images/property-cover-1.jpg" alt="Design 1 — Hotel Ramdev, editorial style" />
+          <span class="template-pill"><span class="dot"></span>Editorial &amp; Unhurried</span>
+        </div>
+        <div class="template-body">
+          <h2>Design 1</h2>
+          <div class="sub">Serif · Quiet · Photographic</div>
+          <p>Big sandstone photography, serif headlines, and long uninterrupted sections. Sells the building and the stillness. Reads like a small heritage property rather than a roadside stop.</p>
+          <ul class="template-meta">
+            <li><span class="lbl">Rooms shown</span><span class="val">All six</span></li>
+            <li><span class="lbl">Rates</span><span class="val">₹1,800 – ₹4,000</span></li>
+            <li><span class="lbl">Booking</span><span class="val">Date form → engine</span></li>
+            <li><span class="lbl">Style</span><span class="val">Fraunces · warm sand</span></li>
+          </ul>
+          <div class="template-cta-row">
+            <a href="template-1/" class="btn btn-primary">Preview</a>
+            <a href="template-1/rooms.html" class="btn btn-outline">See Rooms</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="template-card">
+        <div class="template-img">
+          <img src="template-2/images/property-reception-lobby-3.jpg" alt="Design 2 — Hotel Ramdev, modern style" />
+          <span class="template-pill"><span class="dot"></span>Modern &amp; Direct</span>
+        </div>
+        <div class="template-body">
+          <h2>Design 2</h2>
+          <div class="sub">Sans · Structured · Booking-forward</div>
+          <p>A booking card sitting in the hero, rates on every room tile, and facilities laid out in a grid. The most conversion-focused of the three — good if most guests arrive already knowing their dates.</p>
+          <ul class="template-meta">
+            <li><span class="lbl">Rooms shown</span><span class="val">All six</span></li>
+            <li><span class="lbl">Rates</span><span class="val">₹1,800 – ₹4,000</span></li>
+            <li><span class="lbl">Booking</span><span class="val">Hero card → engine</span></li>
+            <li><span class="lbl">Style</span><span class="val">Sora · clean light</span></li>
+          </ul>
+          <div class="template-cta-row">
+            <a href="template-2/" class="btn btn-primary">Preview</a>
+            <a href="template-2/rooms.html" class="btn btn-outline">See Rooms</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="template-card">
+        <div class="template-img">
+          <img src="template-3/images/property-cover-2.jpg" alt="Design 3 — Hotel Ramdev, value-led style" />
+          <span class="template-pill"><span class="dot"></span>Practical &amp; Value-led</span>
+        </div>
+        <div class="template-body">
+          <h2>Design 3</h2>
+          <div class="sub">Sans · Dense · Information-first</div>
+          <p>Rates, distances and facilities right up front, with a booking strip under the hero. Closest to how a guest comparing on an aggregator reads a page — least decorative, fastest to scan.</p>
+          <ul class="template-meta">
+            <li><span class="lbl">Rooms shown</span><span class="val">All six</span></li>
+            <li><span class="lbl">Rates</span><span class="val">₹1,800 – ₹4,000</span></li>
+            <li><span class="lbl">Booking</span><span class="val">Booking strip → engine</span></li>
+            <li><span class="lbl">Style</span><span class="val">Mulish · high contrast</span></li>
+          </ul>
+          <div class="template-cta-row">
+            <a href="template-3/" class="btn btn-primary">Preview</a>
+            <a href="template-3/rooms.html" class="btn btn-outline">See Rooms</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="container">
+    <div class="how-header">
+      <h2>What's the <em>same</em> in all three.</h2>
+      <p>The design is the only variable. Everything a guest actually relies on is identical across the three.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-step">
+        <div class="n">01</div>
+        <h3>The same property record</h3>
+        <p>Six room types, real rates, 42 amenities, the house rules verbatim, and the landmark distances — all from the hotel&#39;s own record.</p>
+      </div>
+      <div class="how-step">
+        <div class="n">02</div>
+        <h3>The same 34 photographs</h3>
+        <p>Every image is a real photograph of this hotel — the facade, the lobby, all six rooms and their bathrooms. Nothing stock, nothing generated.</p>
+      </div>
+      <div class="how-step">
+        <div class="n">03</div>
+        <h3>The same booking page</h3>
+        <p>Every booking button on every page opens <a href="https://digibooking.in/H585" target="_blank" rel="noopener">digibooking.in/H585</a> — the hotel&#39;s own engine, which owns live rates and availability.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    Hotel Ramdev · Jaipal Basti, Pokhran, Rajasthan 345023 · <a href="https://digibooking.in/H585" target="_blank" rel="noopener">Book direct</a> · Powered by <a href="https://digistay.ai">DigiStay</a>
+  </div>
+</footer>
+
+</body>
+</html>
